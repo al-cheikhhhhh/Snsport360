@@ -97,7 +97,7 @@ export function ContactPage() {
               </h3>
               <p className="text-white/70 text-sm"
                 style={{ fontFamily: 'var(--font-body)' }}>
-                +221 33 123 45 67
+                +221 77 168 24 43
               </p>
             </GlassCard>
 
